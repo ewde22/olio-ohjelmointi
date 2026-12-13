@@ -7,4 +7,4 @@ Tässä repossa on Olio-ohjelmointikurssin tehtävät
 - **h3:** harjoitus 3a palautettu, harjoitus 3b palautettu
 - **h4:** harjoitus 4 palautettu
 - **h5:** harjoitus 5 palautettu
-- **h6:**
+- **h6:** harjoitus 6a palautettu, harjoitus 6b palautettu
